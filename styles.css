@@ -162,3 +162,19 @@ h4{
 .col-4:hover{
 transform: translateY(-5px);
 }
+
+/* offer */
+
+.offer{
+background: radial-gradient(#fff,#ffd6d6);
+margin-top: 80px;
+padding: 80px 0;
+}
+
+.col-2 .offer-img{
+  padding: 30px;
+}
+
+small{
+  color: #555;
+}
