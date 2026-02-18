@@ -49,25 +49,25 @@ let Indicator = document.getElementById("Indicator");
 // Initialize - Show Login Form by default
 function initializeFormPage(){
   if(LoginForm && RegForm && Indicator){
-    LoginForm.style.transform = "translateX(0px)";
-    RegForm.style.transform = "translateX(340px)";
-    Indicator.style.transform = "translateX(0px)";
+    LoginForm.style.transform = "translateX(0)";
+    RegForm.style.transform = "translateX(100%)";
+    Indicator.style.transform = "translateX(0)";
   }
 }
 
 function register(){
   if(RegForm && LoginForm && Indicator){
-    RegForm.style.transform = "translateX(0px)";
-    LoginForm.style.transform = "translateX(-340px)";
-    Indicator.style.transform = "translateX(100px)";
+    RegForm.style.transform = "translateX(0)";
+    LoginForm.style.transform = "translateX(-100%)";
+    Indicator.style.transform = "translateX(100%)";
   }
 }
 
 function login(){
   if(RegForm && LoginForm && Indicator){
-    RegForm.style.transform = "translateX(340px)";
-    LoginForm.style.transform = "translateX(0px)";
-    Indicator.style.transform = "translateX(0px)";
+    RegForm.style.transform = "translateX(100%)";
+    LoginForm.style.transform = "translateX(0)";
+    Indicator.style.transform = "translateX(0)";
   }
 }
 
