@@ -31,3 +31,24 @@ SmallImg[2].onclick = function(){
 SmallImg[3].onclick = function(){
   ProductImg.src = SmallImg[3].src;
 }
+
+// js for toggle form 
+
+let LoginForm = document.getElementById("LoginForm");
+let RegForm = document.getElementById("RegForm");
+let Indicator = document.getElementById("Indicators");
+
+function register(){
+  RegForm.style.transform ="translateX(0px)";
+  LoginForm.style.transform ="translateX(0px)";
+
+}
+
+function login(){
+  RegForm.style.transform ="translateX(300px)";
+  LoginForm.style.transform ="translateX(30px)";
+
+}
+
+register();
+login();
